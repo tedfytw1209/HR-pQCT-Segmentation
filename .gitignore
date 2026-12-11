@@ -143,3 +143,6 @@ logs/
 
 # trained models
 trained_models/
+
+# segment_and_compare.py outputs (masks, figures, metrics from patient scans)
+results/
